@@ -1,3 +1,6 @@
+## 2023-04-19
+- Switched from copilot to codeium
+
 ## 2022-02-27
 
 - Improved LSP default configuration.  Please delete your `~/.config/nvim/lua/user/lsp.lua` to be recreated (upgrade first)
