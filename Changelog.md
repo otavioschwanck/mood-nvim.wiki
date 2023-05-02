@@ -1,3 +1,8 @@
+## 2023-05-02
+
+- Removed barbar.
+- Added harpoon (See more at handbook).
+
 ## 2023-04-19
 - Switched from copilot to codeium
 
